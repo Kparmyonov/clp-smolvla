@@ -1,11 +1,9 @@
 # Окружение, на котором шли обучение и оценка: Python 3.12, NVIDIA RTX 3090, драйвер 580.
 # Версии взяты из pip freeze последних запусков (Ivanov/logs/13_eval_seeds_environment.txt).
-# Ставить: pip install -r requirements-train.txt
 lerobot[core_scripts,smolvla,training] @ git+https://github.com/huggingface/lerobot.git@d3793b7e36522321c1c455f0dc4826db3793dceb
 hf-libero==0.1.5
 mujoco==3.8.1
 torch==2.11.0
 torchvision==0.26.0
 torchcodec==0.11.1
-# scipy нужен ночной очереди (binomtest); его версия не записана.
 scipy
