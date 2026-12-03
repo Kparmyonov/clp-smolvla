@@ -1,0 +1,14 @@
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 5165.13it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 5315.01it/s]
+Reducing the number of VLM layers to 12 ...
+Loading weights from local directory
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 4962.87it/s]
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+{'paired-clp': 162.99112550041173, 'baseline': 245.27359799685655, 'v6-skip2': 222.65255999809597, 'v6-skip4': 199.7226405001129, 'v6-skip6': 177.6105189928785, 'v6-skip8': 154.65380750538316, 'v6-hybrid': 167.42894749040715} v6-hybrid v6-skip8

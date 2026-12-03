@@ -1,0 +1,22 @@
+2026-11-27T12:19:16+03:00  Waiting for the latency benchmark and checkpoint reload verification
+2026-11-27T12:21:16+03:00  Training v6-hybrid, seed 0 | v6-hybrid/train.log
+2026-11-27T16:03:35+03:00  v6-hybrid, 400 simulation episodes, evaluation seed 0 | v6-hybrid/eval-400.log
+2026-11-27T17:00:59+03:00  v6-hybrid, evaluation seed 0: 177/400
+2026-11-27T17:00:59+03:00  Training v6-skip8, seed 0 | v6-skip8/train.log
+2026-11-27T20:48:15+03:00  v6-skip8, 400 simulation episodes, evaluation seed 0 | v6-skip8/eval-400.log
+2026-11-27T21:46:41+03:00  v6-skip8, evaluation seed 0: 158/400
+2026-11-27T21:46:41+03:00  paired-clp, 400 simulation episodes, evaluation seed 1 | paired-clp/eval-400-seed1.log
+2026-11-27T22:43:36+03:00  paired-clp, evaluation seed 1: 174/400
+2026-11-27T22:43:36+03:00  v6-hybrid, 400 simulation episodes, evaluation seed 1 | v6-hybrid/eval-400-seed1.log
+2026-11-27T23:40:37+03:00  v6-hybrid, evaluation seed 1: 177/400
+2026-11-27T23:40:37+03:00  paired-clp, 400 simulation episodes, evaluation seed 2 | paired-clp/eval-400-seed2.log
+2026-11-28T00:38:03+03:00  paired-clp, evaluation seed 2: 173/400
+2026-11-28T00:38:03+03:00  v6-hybrid, 400 simulation episodes, evaluation seed 2 | v6-hybrid/eval-400-seed2.log
+2026-11-28T01:35:40+03:00  v6-hybrid, evaluation seed 2: 169/400
+2026-11-28T01:35:40+03:00  Training paired-clp, seed 1 | paired-clp-seed1/train.log
+2026-11-28T05:05:53+03:00  paired-clp-seed1, 400 simulation episodes, evaluation seed 0 | paired-clp-seed1/eval-400.log
+2026-11-28T06:03:55+03:00  paired-clp-seed1, evaluation seed 0: 163/400
+2026-11-28T06:03:55+03:00  Training v6-hybrid, seed 1 | v6-hybrid-seed1/train.log
+2026-11-28T09:42:50+03:00  v6-hybrid-seed1, 400 simulation episodes, evaluation seed 0 | v6-hybrid-seed1/eval-400.log
+2026-11-28T10:39:26+03:00  v6-hybrid-seed1, evaluation seed 0: 180/400
+2026-11-28T10:39:26+03:00  Completed both V6 variants, expanded comparison and independent training-seed repeats.

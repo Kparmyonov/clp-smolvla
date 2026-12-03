@@ -1,0 +1,14 @@
+2026-11-28T17:27:19+03:00  Benchmarking skip7 against paired CLP on the 3090
+2026-11-28T17:28:19+03:00  Latency difference +2.02%; match=True
+2026-11-28T17:28:19+03:00  Training v6-skip7, seed 0 | v6-skip7/train.log
+2026-11-28T21:15:57+03:00  v6-skip7, 400 simulation episodes, evaluation seed 0 | v6-skip7/eval-400.log
+2026-11-28T22:12:57+03:00  v6-skip7, evaluation seed 0: 180/400
+2026-11-28T22:12:57+03:00  Training v6-skip7, seed 1 | v6-skip7-seed1/train.log
+2026-11-29T01:59:32+03:00  v6-skip7-seed1, 400 simulation episodes, evaluation seed 0 | v6-skip7-seed1/eval-400.log
+2026-11-29T02:58:20+03:00  v6-skip7-seed1, evaluation seed 0: 162/400
+2026-11-29T02:58:20+03:00  v6-skip7, 400 simulation episodes, evaluation seed 1 | v6-skip7/eval-400-seed1.log
+2026-11-29T03:56:34+03:00  v6-skip7, evaluation seed 1: 171/400
+2026-11-29T03:56:34+03:00  v6-skip7, 400 simulation episodes, evaluation seed 2 | v6-skip7/eval-400-seed2.log
+2026-11-29T04:53:43+03:00  v6-skip7, evaluation seed 2: 169/400
+2026-11-29T04:53:43+03:00  Analyzing paired LIBERO results
+2026-11-29T04:53:44+03:00  Completed scheduled experiments and analysis. See day3/results.txt and day3/success-latency.png.

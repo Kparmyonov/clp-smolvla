@@ -1,0 +1,14 @@
+{
+  "expert_skip": [
+    9,
+    11
+  ],
+  "vlm_layers": 12,
+  "active_expert_layers": 10,
+  "removed": [
+    8,
+    9,
+    10,
+    11
+  ]
+}
