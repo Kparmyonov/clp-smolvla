@@ -1,0 +1,11 @@
+hf_libero==0.1.5
+-e git+https://github.com/huggingface/lerobot.git@d3793b7e36522321c1c455f0dc4826db3793dceb#egg=lerobot
+# Editable install with no version control (lerobot_robot_vla_arms==0.1.0)
+-e /home/alla/Projects/robocup-lerobot
+mujoco==3.8.1
+torch==2.11.0
+torchcodec==0.11.1
+torchvision==0.26.0
+name, driver_version
+NVIDIA GeForce RTX 3090, 580.178.04
+research/clp-plan HEAD 57b6089cf3ef305c575ee56642eb2d266de6ff68

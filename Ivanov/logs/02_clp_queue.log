@@ -1,0 +1,17 @@
+2026-11-26T18:48:05+03:00  Waiting for baseline training | baseline-seed0/train.log
+2026-11-26T22:32:37+03:00  baseline-seed0: 80 LIBERO episodes at 9000 updates | baseline-seed0/gate-9000.log
+2026-11-26T22:46:56+03:00  baseline-seed0 gate-9000: 26/80 successes
+2026-11-26T22:46:56+03:00  baseline-seed0: 80 LIBERO episodes at 12000 updates | baseline-seed0/gate-12000.log
+2026-11-26T23:00:46+03:00  baseline-seed0 gate-12000: 30/80 successes
+2026-11-26T23:00:46+03:00  Plateau comparison: earlier-only wins 8, later-only wins 12, exact paired p=0.5034
+2026-11-26T23:00:46+03:00  Resume baseline to 15,000 updates | baseline-seed0/resume.log
+2026-11-26T23:56:09+03:00  baseline-seed0: 400 LIBERO episodes at 15000 updates | baseline-seed0/eval-400.log
+2026-11-27T00:57:03+03:00  baseline-seed0 eval-400: 172/400 successes
+2026-11-27T00:57:03+03:00  Calibrate CLP and verify pruned checkpoint reloads | overnight/pruning.log
+2026-11-27T00:57:37+03:00  Train paired-clp to 15000 updates | paired-clp/train.log
+2026-11-27T04:24:19+03:00  paired-clp: 400 LIBERO episodes at 15000 updates | paired-clp/eval-400.log
+2026-11-27T05:20:15+03:00  paired-clp eval-400: 173/400 successes
+2026-11-27T05:20:15+03:00  Train random-control to 15000 updates | random-control/train.log
+2026-11-27T08:49:06+03:00  random-control: 400 LIBERO episodes at 15000 updates | random-control/eval-400.log
+2026-11-27T09:47:58+03:00  random-control eval-400: 152/400 successes
+2026-11-27T09:47:58+03:00  Completed baseline, paired CLP and random control, with 400 evaluation episodes each.
