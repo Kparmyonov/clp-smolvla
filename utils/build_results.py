@@ -1,10 +1,4 @@
-"""Собирает utils/results.json из журналов и JSON-файлов в Ivanov/logs и Parmyonov/logs.
-
-Запуск из любой папки: python utils/build_results.py
-Кривые обучения берутся из журналов обучения (*.log.gz), всё остальное — из JSON-файлов, которые
-скрипты эксперимента сохранили на сервере: успех каждого эпизода (eval_info.json от lerobot-eval),
-кривые проверки (validation.json), удалённые слои и баллы CKA, пропущенные слои expert, замеры скорости.
-"""
+"""Собирает utils/results.json из журналов и JSON-файлов в Ivanov/logs и Parmyonov/logs"""
 import gzip
 import json
 import re
